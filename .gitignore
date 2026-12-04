@@ -1,0 +1,10 @@
+# local machine state and personal notes - never published
+README.private.md
+setup-admin.log
+backup/
+publish.ps1
+start-menu-groups.yaml
+setup-admin.ps1
+setup-chrome-policy.ps1
+set-icon.ps1
+fix-*.ps1
